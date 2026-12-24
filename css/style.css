@@ -1,31 +1,40 @@
-@font-face {
-  font-family: 'Commodore';
-  src: url('CommodorePixelized.ttf');
-}
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
 body {
-  font-family: 'Verdana';
+  font-family: 'Verdana', sans-serif;
   text-align: center;
-  color: #BBB;
+  color: #f5f5f5;
+  background: radial-gradient(circle at top, #1d2b64 0%, #0b0c1a 60%, #000 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
 }
 canvas {
   font-size: 24px;
+  border: 4px solid #e62429;
+  border-radius: 8px;
+  box-shadow: 0 0 0 4px #f0c04a, 0 0 35px rgba(230, 36, 41, 0.8);
 }
 h1 {
-  font-family: 'Commodore';
+  font-family: 'Bangers', Impact, sans-serif;
+  font-size: 56px;
+  letter-spacing: 4px;
+  color: #f0c04a;
+  text-shadow: 3px 3px 0 #e62429, 6px 6px 0 #000;
 }
 a:link {
-  color: #888888;
+  color: #f0c04a;
 }
 a:visited {
-  color: #666666;
+  color: #c99a2e;
 }
-a:active {
-  color: #DDDDDD;
+a:hover, a:active {
+  color: #ff5a5f;
 }
 td {
   text-align: center;
   -webkit-touch-callout: none;
   -webkit-user-select: none;
+  user-select: none;
 }
 div {
   width: 750px;
@@ -34,11 +43,19 @@ div {
 input[type=button] {
   height: 120px;
   width: 120px;
+  font-family: 'Bangers', Impact, sans-serif;
   font-size: 200%;
+  color: #fff;
+  background: linear-gradient(#e62429, #8b0f13);
+  border: 3px solid #f0c04a;
+  border-radius: 16px;
+  box-shadow: 0 6px 0 #000;
+  cursor: pointer;
   box-sizing: content-box;
-  -moz-box-sizing: content-box;
-  -ms-box-sizing: content-box;
-  -webkit-box-sizing: content-box;
+}
+input[type=button]:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #000;
 }
 input#spcbar {
   width: 250px;
